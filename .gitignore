@@ -1,0 +1,28 @@
+
+# ESP-IDF generated files
+build/
+managed_components/
+sdkconfig.old*
+
+# Espressif IDE generated files
+.metadata/
+.settings/
+.project
+.cproject
+.clangd
+
+# Python generated files
+__pycache__/
+*.pyc
+venv/
+
+# Temporary files
+*.log
+*.tmp
+
+# Credentials and sensitive files
+.env
+secrets.h
+credentials.h
+*.pem
+*.key
